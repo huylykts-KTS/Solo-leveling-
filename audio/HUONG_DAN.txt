@@ -1,0 +1,10 @@
+HUONG DAN SU DUNG THU MUC AUDIO CHO SOLO LEVELING
+==================================================
+1. Giai nen file audio.zip se thay thu muc 'audio/' chua 18 file hieu ung MP3.
+2. Mo repo GitHub cua ban (https://github.com/huylykts-KTS/Solo-leveling-).
+3. Bam Add file -> Upload files.
+4. Keo tha CA THU MUC 'audio' vao khung upload (cung cap voi index.html).
+5. Bam Commit changes, doi 1-2 phut roi tai lai trang web.
+
+Luu y: Nhac nen (BGM) co ten bgm_menu.mp3, bgm_igris.mp3, bgm_b0.mp3...bgm_b5.mp3
+Neu ban tai nhac nen ve, hay doi ten dung nhu tren va bo chung vao cung thu muc audio/ nay.
